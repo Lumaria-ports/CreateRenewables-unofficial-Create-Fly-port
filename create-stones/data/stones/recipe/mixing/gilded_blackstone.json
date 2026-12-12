@@ -1,17 +1,13 @@
 {
-    "type": "create:mixing",
-    "heat_requirement": "heated",
-    "ingredients": [
-        {
-            "item": "minecraft:blackstone"
-        },
-        {
-            "item": "minecraft:gold_ingot"
-        }
-    ],
-    "results": [
-        {
-            "id": "minecraft:gilded_blackstone"
-        }
-    ]
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    "minecraft:blackstone",
+    "minecraft:gold_ingot"
+  ],
+  "results": [
+    {
+      "id": "minecraft:gilded_blackstone"
+    }
+  ]
 }

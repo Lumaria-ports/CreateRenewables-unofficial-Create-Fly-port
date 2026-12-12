@@ -1,37 +1,27 @@
 {
-    "type": "create:compacting",
-    "ingredients": [
-        {
-            "item": "minecraft:netherrack"
-        },
-        {
-            "item": "minecraft:end_stone"
-        },
-        {
-            "item": "minecraft:calcite"
-        },
-        {
-            "item": "minecraft:calcite"
-        },
-        {
-            "item": "minecraft:calcite"
-        },
-        {
-            "item": "minecraft:calcite"
-        },
-        {
-            "type": "fluid_stack",
-            "amount": 1000,
-            "fluid": "minecraft:water"
-        }
-    ],
-    "results": [
-        {
-            "id": "minecraft:end_stone"
-        },
-        {
-            "chance": 0.7,
-            "id": "minecraft:end_stone"
-        }
-    ]
+  "type": "create:compacting",
+  "ingredients": [
+    "minecraft:netherrack",
+    "minecraft:end_stone",
+    "minecraft:calcite",
+    "minecraft:calcite",
+    "minecraft:calcite",
+    "minecraft:calcite"
+  ],
+  "fluid_ingredients": [
+    {
+      "type": "fluid_stack",
+      "amount": 81000,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:end_stone"
+    },
+    {
+      "chance": 0.7,
+      "id": "minecraft:end_stone"
+    }
+  ]
 }

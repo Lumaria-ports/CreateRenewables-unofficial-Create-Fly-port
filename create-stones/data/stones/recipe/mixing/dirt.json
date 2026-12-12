@@ -1,21 +1,19 @@
 {
-    "type": "create:mixing",
-    "ingredients": [
-        {
-            "item": "minecraft:sand"
-        },
-        {
-            "item": "minecraft:gravel"
-        },
-        {
-            "type": "fluid_stack",
-            "amount": 900,
-            "fluid": "minecraft:water"
-        }
-    ],
-    "results": [
-        {
-            "item": "minecraft:dirt"
-        }
-    ]
+  "type": "create:mixing",
+  "ingredients": [
+    "minecraft:sand",
+    "minecraft:gravel"
+  ],
+  "fluid_ingredients": [
+    {
+      "type": "fluid_stack",
+      "amount": 72900,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:dirt"
+    }
+  ]
 }

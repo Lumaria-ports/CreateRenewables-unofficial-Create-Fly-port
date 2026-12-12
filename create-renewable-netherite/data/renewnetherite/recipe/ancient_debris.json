@@ -1,45 +1,31 @@
 {
-    "type": "create:mixing",
-    "heat_requirement": "superheated",
-    "ingredients": [
-        {
-            "item": "minecraft:gilded_blackstone"
-        },
-        {
-            "item": "minecraft:gilded_blackstone"
-        },
-        {
-            "item": "minecraft:netherrack"
-        },
-        {
-            "item": "minecraft:netherrack"
-        },
-        {
-            "item": "minecraft:basalt"
-        },
-        {
-            "item": "minecraft:basalt"
-        },
-        {
-            "item": "minecraft:ancient_debris"
-        },
-        {
-            "item": "minecraft:ancient_debris"
-        },
-        {
-            "type": "fluid_stack",
-            "amount": 1000,
-            "fluid": "minecraft:lava"
-        }
-    ],
-    "results": [
-        {
-            "count": 2,
-            "id": "minecraft:ancient_debris"
-        },
-        {
-            "chance": 0.05,
-            "id": "minecraft:ancient_debris"
-        }
-    ]
+  "type": "create:mixing",
+  "heat_requirement": "superheated",
+  "ingredients": [
+    "minecraft:gilded_blackstone",
+    "minecraft:gilded_blackstone",
+    "minecraft:netherrack",
+    "minecraft:netherrack",
+    "minecraft:basalt",
+    "minecraft:basalt",
+    "minecraft:ancient_debris",
+    "minecraft:ancient_debris"
+  ],
+  "fluid_ingredients": [
+    {
+      "type": "fluid_stack",
+      "amount": 81000,
+      "fluid": "minecraft:lava"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "minecraft:ancient_debris"
+    },
+    {
+      "chance": 0.05,
+      "id": "minecraft:ancient_debris"
+    }
+  ]
 }

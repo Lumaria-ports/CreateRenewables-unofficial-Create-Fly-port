@@ -1,19 +1,19 @@
 {
-    "type": "create:mixing",
-    "heat_requirement": "heated",
-    "ingredients": [
-        {
-            "tag": "c:cobblestones"
-        },
-        {
-            "type": "fluid_tag",
-            "amount": 800,
-            "fluid_tag": "c:milk"
-        }
-    ],
-    "results": [
-        {
-            "id": "minecraft:diorite"
-        }
-    ]
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    "#c:cobblestones"
+  ],
+  "fluid_ingredients": [
+    {
+      "type": "fluid_tag",
+      "amount": 64800,
+      "fluid_tag": "#c:milk"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:diorite"
+    }
+  ]
 }

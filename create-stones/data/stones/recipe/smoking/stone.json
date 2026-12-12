@@ -1,11 +1,9 @@
 {
-    "type": "minecraft:smoking",
-	"cookingtime": 100,
-    "experience": 0.0,
-    "ingredient": {
-        "item": "minecraft:stone"
-    },
-    "result": {
-        "id": "minecraft:deepslate"
-    }
+  "type": "minecraft:smoking",
+  "ingredient": "minecraft:stone",
+  "cookingtime": 100,
+  "experience": 0.0,
+  "result": {
+    "id": "minecraft:deepslate"
+  }
 }

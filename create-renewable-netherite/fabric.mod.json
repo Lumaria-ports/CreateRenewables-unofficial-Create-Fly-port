@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "create_renewable_netherite",
+  "version": "2.0.1",
+  "name": "Create: Renewable Netherite (unofficial 26.3 port)",
+  "description": "Adds a recipe to make netherite renewable in the create mod.",
+  "authors": [
+    "dedouwe26",
+    "0xDED"
+  ],
+  "license": "MIT",
+  "icon": "pack.png",
+  "environment": "*",
+  "contact": {
+    "homepage": "https://modrinth.com/mod/create-renewable-netherite",
+    "sources": "https://github.com/dedouwe26/Minecraft-Datapacks"
+  },
+  "depends": {
+    "fabricloader": "*",
+    "fabric-api": "*",
+    "minecraft": ">=26.3- <26.4-",
+    "create": ">=6.0.9-3 <6.1.0"
+  }
+}

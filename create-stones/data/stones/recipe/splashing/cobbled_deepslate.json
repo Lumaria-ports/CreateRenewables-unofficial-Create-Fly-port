@@ -1,13 +1,9 @@
 {
-    "type": "create:splashing",
-    "ingredients": [
-        {
-            "item": "minecraft:cobbled_deepslate"
-        }
-    ],
-    "results": [
-        {
-            "id": "minecraft:cobblestone"
-        }
-    ]
+  "type": "create:splashing",
+  "ingredient": "minecraft:cobbled_deepslate",
+  "results": [
+    {
+      "id": "minecraft:cobblestone"
+    }
+  ]
 }

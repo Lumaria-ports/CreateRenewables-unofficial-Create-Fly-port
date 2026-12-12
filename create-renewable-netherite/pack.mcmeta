@@ -1,6 +1,7 @@
 {
-	"pack": {
-		"pack_format": 48,
-		"description": "Adds a recipe to make netherite renewable in the create mod."
-	}
+  "pack": {
+    "description": "Adds a recipe to make netherite renewable in the create mod.",
+    "min_format": 121,
+    "max_format": 121
+  }
 }

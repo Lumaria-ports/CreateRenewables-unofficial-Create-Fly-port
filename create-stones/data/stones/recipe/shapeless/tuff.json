@@ -1,16 +1,12 @@
 {
-    "type": "minecraft:crafting_shapeless",
-    "category": "building",
-    "ingredients": [
-        {
-            "item": "minecraft:andesite"
-        },
-        {
-            "item": "minecraft:diorite"
-        }
-    ],
-    "result": {
-        "id": "minecraft:tuff",
-        "count": 2
-    }
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:andesite",
+    "minecraft:diorite"
+  ],
+  "result": {
+    "id": "minecraft:tuff",
+    "count": 2
+  }
 }

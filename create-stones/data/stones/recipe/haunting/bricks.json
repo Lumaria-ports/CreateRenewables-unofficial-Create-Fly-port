@@ -1,13 +1,9 @@
 {
-    "type": "create:haunting",
-    "ingredients": [
-        {
-            "item": "minecraft:bricks"
-        }
-    ],
-    "results": [
-        {
-            "id": "minecraft:nether_bricks"
-        }
-    ]
+  "type": "create:haunting",
+  "ingredient": "minecraft:bricks",
+  "results": [
+    {
+      "id": "minecraft:nether_bricks"
+    }
+  ]
 }
