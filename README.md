@@ -1,6 +1,19 @@
-# Create: Stones and Create: Renewable Netherite, unofficial 26.3 port
+> [!IMPORTANT]
+> **This is an unofficial Minecraft 26.3 (Fabric / Create Fly) port, made with AI.**
+> The porting work was done by **Claude**, an AI model by
+> Anthropic, directed by the owner of this repository. Treat the code as AI-written: it has not
+> had a line-by-line human review.
+>
+> It is not made or endorsed by the original author. Please report problems with this port here, not to them.
+>
+> - **Started from:** the Create: Stones and Create: Renewable Netherite datapacks by dedouwe26 / 0xDED
+> - **Changes:** turned into Fabric 26.3 mods for Create Fly
+> - **Testing:** the owner has tried the recipes in game
+> - **Art:** no textures in this port.
+> - **License:** MIT as listed on Modrinth; the original repository has no license file
+> - **Modified:** December 2026
 
-> **Note:** this port was made by Claude (Anthropic's AI).
+# Create: Stones and Create: Renewable Netherite, unofficial 26.3 port
 
 Unofficial ports to Minecraft 26.3 Fabric and [Create Fly](https://github.com/ZurrTum/Create-Fly) 26.3-6.0.9-3 of two
 datapacks by dedouwe26 / 0xDED:
